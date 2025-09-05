@@ -21,7 +21,7 @@ The dashboard provides insights into **sales, profit, customers, and regional pe
 
 ## 🔹 Files
 - `Superstore.pbix` → Power BI dashboard file
-- `SampleSuperstore.csv` → Dataset
+- `Sample - Superstore.csv` → Dataset
 - `Superstore.pdf` → Images of dashboards
 
 ---
