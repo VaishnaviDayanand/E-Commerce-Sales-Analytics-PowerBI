@@ -27,8 +27,12 @@ The dashboard provides insights into **sales, profit, customers, and regional pe
 ---
 
 ## 🔹 Dashboard Preview
-![Sales Overview](screenshots/sales-overview.png)
-![Regional Analysis](screenshots/regional-analysis.png)
+<img width="2767" height="1600" alt="Superstore-1" src="https://github.com/user-attachments/assets/5ab08287-5999-445c-8b36-b9aa18911f8d" />
+<img width="2767" height="1600" alt="Superstore-2" src="https://github.com/user-attachments/assets/936fafcb-41a9-4387-ac62-bdaedc48bce5" />
+<img width="2767" height="1600" alt="Superstore-3" src="https://github.com/user-attachments/assets/b3f62f1a-2d05-4b68-9ecd-a1b71a215474" />
+<img width="2767" height="1600" alt="Superstore-4" src="https://github.com/user-attachments/assets/e3aa81d3-ab59-459f-8853-07b9465838ce" />
+
+
 
 ---
 
